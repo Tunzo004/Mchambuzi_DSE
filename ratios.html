@@ -1,0 +1,44 @@
+<!doctype html>
+<html lang="sw">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="description" content="Jifunze uwiano wa kifedha unaotumiwa kutathmini kampuni za DSE.">
+  <meta name="theme-color" content="#0c253f">
+  <title>Jifunze uwiano | Mchambuzi wa Hisa</title>
+  <link rel="icon" href="assets/logo.svg" type="image/svg+xml">
+  <link rel="stylesheet" href="css/style.css">
+  <script src="https://cdn.jsdelivr.net/npm/@supabase/supabase-js@2" defer></script>
+  <script src="js/supabase-client.js" defer></script>
+  <script src="js/main.js" defer></script>
+  <script src="js/auth.js" defer></script>
+</head>
+<body>
+  <a class="skip-link" href="#main">Ruka hadi maudhui</a>
+  <header class="site-header"><div class="container header-inner"><a class="brand" href="index.html" aria-label="Mchambuzi wa Hisa - mwanzo"><img src="assets/logo.svg" alt="" width="40" height="40"><span>Mchambuzi <strong>wa Hisa</strong></span></a><button class="menu-toggle" type="button" aria-expanded="false" aria-controls="primary-nav" aria-label="Fungua menyu"><span></span><span></span><span></span></button><nav class="site-nav" id="primary-nav" aria-label="Menyu kuu"><a href="index.html">Mwanzo</a><a href="analyzer.html">Chambua hisa</a><a href="ratios.html" aria-current="page">Jifunze uwiano</a><a href="history.html">Uchambuzi wangu</a><a href="about.html">Kuhusu</a><div class="auth-controls" id="auth-controls" aria-live="polite"></div><button class="theme-toggle" type="button" aria-label="Washa hali ya giza" title="Badili mwonekano"><span aria-hidden="true">☾</span></button></nav></div></header>
+  <main id="main">
+    <section class="page-hero"><div class="container"><p class="eyebrow">MWONGOZO WA MSINGI</p><h1>Jifunze kusoma uwiano.</h1><p>Uwiano husaidia kufupisha taarifa za kifedha. Hakuna uwiano mmoja unaosimulia hadithi yote.</p></div></section>
+    <section class="section"><div class="container">
+      <div class="notice notice-info ratios-intro"><span aria-hidden="true">i</span><p>Vizingiti vilivyo hapa ni mwongozo rahisi wa elimu unaotumiwa na kichambuzi hiki, si sheria zisizobadilika. Linganisha kampuni na historia yake na sekta yake.</p></div>
+      <div class="table-wrap learn-table-wrap"><table class="data-table learn-table"><caption>Maana ya uwiano unaopatikana kwenye kichambuzi</caption><thead><tr><th scope="col">Uwiano</th><th scope="col">Fomula</th><th scope="col">Una maana gani?</th><th scope="col">Mwongozo wa zana</th></tr></thead><tbody>
+        <tr><th scope="row">EPS <span>Faida kwa hisa</span></th><td>Faida halisi ÷ idadi ya hisa</td><td>Faida ya kampuni inayohusishwa na kila hisa moja.</td><td>EPS chanya huonyesha faida; hakuna kizingiti cha alama.</td></tr>
+        <tr><th scope="row">P/E <span>Bei / faida</span></th><td>Bei ya hisa ÷ EPS</td><td>Bei unayolipa kwa kila shilingi ya faida kwa hisa.</td><td>Chini ya 15 hupata alama; linganisha ukuaji na sekta.</td></tr>
+        <tr><th scope="row">P/B <span>Bei / thamani ya vitabu</span></th><td>Bei ya hisa ÷ (mtaji ÷ hisa)</td><td>Bei ya soko ikilinganishwa na mtaji wa uhasibu kwa hisa.</td><td>Chini ya 1.5 hupata alama; thamani ya vitabu si thamani ya soko.</td></tr>
+        <tr><th scope="row">ROE <span>Faida / mtaji</span></th><td>Faida halisi ÷ mtaji wa wanahisa × 100</td><td>Faida inayopatikana kwa kila shilingi ya mtaji.</td><td>Zaidi ya 15% hupata alama.</td></tr>
+        <tr><th scope="row">ROA <span>Faida / mali</span></th><td>Faida halisi ÷ jumla ya mali × 100</td><td>Ufanisi wa kutumia mali kutengeneza faida.</td><td>Hakuna kizingiti cha alama; sekta zina mahitaji tofauti ya mali.</td></tr>
+        <tr><th scope="row">Debt-to-Equity <span>Deni / mtaji</span></th><td>Jumla ya madeni ÷ mtaji wa wanahisa</td><td>Kiasi cha madeni kwa kila shilingi ya mtaji.</td><td>Chini ya 1 hupata alama; kiwango kinachokubalika hutegemea sekta.</td></tr>
+        <tr><th scope="row">Current Ratio <span>Uwiano wa muda mfupi</span></th><td>Mali za muda mfupi ÷ madeni ya muda mfupi</td><td>Uwezo wa kulipa madeni yanayokaribia kulipwa.</td><td>Zaidi ya 1.5 hupata alama; juu sana pia inaweza kuashiria mali zisizotumika.</td></tr>
+        <tr><th scope="row">Net Profit Margin <span>Faida halisi / mapato</span></th><td>Faida halisi ÷ mapato × 100</td><td>Sehemu ya mapato inayobaki kama faida baada ya gharama.</td><td>Zaidi ya 10% hupata alama.</td></tr>
+        <tr><th scope="row">Revenue Growth <span>Ukuaji wa mapato</span></th><td>(Mapato sasa − yaliyopita) ÷ yaliyopita × 100</td><td>Mabadiliko ya mapato ikilinganishwa na kipindi kilichopita.</td><td>Zaidi ya 0% hupata alama.</td></tr>
+        <tr><th scope="row">Profit Growth <span>Ukuaji wa faida</span></th><td>(Faida sasa − iliyopita) ÷ iliyopita × 100</td><td>Mabadiliko ya faida halisi katika vipindi viwili.</td><td>Zaidi ya 0% hupata alama.</td></tr>
+        <tr><th scope="row">Dividend Yield <span>Mavuno ya gawio</span></th><td>Gawio kwa hisa ÷ bei ya hisa × 100</td><td>Gawio la mwaka ukilinganisha na bei ya sasa ya hisa.</td><td>Zaidi ya 0% hupata alama; gawio linaweza kubadilika.</td></tr>
+        <tr><th scope="row">OCF Proxy <span>Mtiririko wa fedha</span></th><td>Mtiririko wa fedha za uendeshaji (OCF)</td><td>Fedha halisi zilizotokana na shughuli za kawaida za kampuni.</td><td>Zaidi ya TZS 0 hupata alama. Hii si FCF kamili.</td></tr>
+      </tbody></table></div>
+      <div class="definition-card"><div><p class="eyebrow">JINSI ALAMA INAVYOHESABIWA</p><h2>Vigezo 10, alama 100.</h2></div><p>Kila kigezo hupata pointi 10 ikiwa kimefikia kizingiti: ROE, Debt-to-Equity, Current Ratio, P/E, P/B, Revenue Growth, Profit Growth, Net Profit Margin, OCF chanya na Dividend Yield chanya. Alama ni muhtasari tu; haipimi ubora wa usimamizi, ushindani, ukwasi wa hisa au hatari nyingine.</p></div>
+      <div class="verdict-legend"><div><span class="verdict-mark mark-green">70+</span><span><strong>Inavutia kwa muda mrefu</strong><small>Chunguza zaidi kabla ya uamuzi.</small></span></div><div><span class="verdict-mark mark-yellow">40–69</span><span><strong>Wastani</strong><small>Kuna mambo ya kuzingatia.</small></span></div><div><span class="verdict-mark mark-red">&lt;40</span><span><strong>Epuka kwa sasa</strong><small>Matokeo ya vigezo ni dhaifu.</small></span></div></div>
+      <div class="center-cta"><a class="button button-primary" href="analyzer.html">Jaribu kichambuzi <span aria-hidden="true">→</span></a></div>
+    </div></section>
+  </main>
+  <footer class="site-footer"><div class="container footer-main"><div class="footer-brand"><a class="brand brand-footer" href="index.html"><img src="assets/logo.svg" alt="" width="36" height="36"><span>Mchambuzi <strong>wa Hisa</strong></span></a><p>Maarifa ya kifedha kwa wawekezaji wa muda mrefu.</p></div><div class="footer-links"><a href="analyzer.html">Chambua hisa</a><a href="ratios.html">Jifunze uwiano</a><a href="history.html">Uchambuzi wangu</a><a href="about.html">Kuhusu</a></div></div><div class="container footer-bottom"><span>© <span data-current-year>2026</span> Mchambuzi wa Hisa</span><span>Zana ya elimu kwa wawekezaji wa DSE.</span></div></footer>
+</body>
+</html>

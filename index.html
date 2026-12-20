@@ -1,0 +1,88 @@
+<!doctype html>
+<html lang="sw">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="description" content="Mchambuzi wa Hisa hukusaidia kuelewa taarifa za kampuni zilizoorodheshwa DSE kwa kutumia uwiano wa kifedha.">
+  <meta name="theme-color" content="#0c253f">
+  <title>Mchambuzi wa Hisa | Anza kuwekeza kwa ufahamu</title>
+  <link rel="icon" href="assets/logo.svg" type="image/svg+xml">
+  <link rel="stylesheet" href="css/style.css">
+  <script src="https://cdn.jsdelivr.net/npm/@supabase/supabase-js@2" defer></script>
+  <script src="js/supabase-client.js" defer></script>
+  <script src="js/main.js" defer></script>
+  <script src="js/auth.js" defer></script>
+</head>
+<body>
+  <a class="skip-link" href="#main">Ruka hadi maudhui</a>
+  <header class="site-header">
+    <div class="container header-inner">
+      <a class="brand" href="index.html" aria-label="Mchambuzi wa Hisa - mwanzo">
+        <img src="assets/logo.svg" alt="" width="40" height="40">
+        <span>Mchambuzi <strong>wa Hisa</strong></span>
+      </a>
+      <button class="menu-toggle" type="button" aria-expanded="false" aria-controls="primary-nav" aria-label="Fungua menyu">
+        <span></span><span></span><span></span>
+      </button>
+      <nav class="site-nav" id="primary-nav" aria-label="Menyu kuu">
+        <a href="index.html" aria-current="page">Mwanzo</a>
+        <a href="analyzer.html">Chambua hisa</a>
+        <a href="ratios.html">Jifunze uwiano</a>
+        <a href="history.html">Uchambuzi wangu</a>
+        <a href="about.html">Kuhusu</a>
+        <div class="auth-controls" id="auth-controls" aria-live="polite"></div>
+        <button class="theme-toggle" type="button" aria-label="Washa hali ya giza" title="Badili mwonekano"><span aria-hidden="true">☾</span></button>
+      </nav>
+    </div>
+  </header>
+  <main id="main">
+    <section class="hero">
+      <div class="container hero-grid">
+        <div class="hero-copy">
+          <p class="eyebrow"><span class="eyebrow-dot"></span> Uwekezaji wa thamani, kwa lugha rahisi</p>
+          <h1>Chambua. Elewa.<br><span>Wekeza kwa ufahamu.</span></h1>
+          <p class="hero-lede">Tafsiri takwimu za taarifa za kifedha kuwa picha inayoeleweka kabla ya kununua hisa kwenye Soko la Hisa la Dar es Salaam.</p>
+          <div class="hero-actions">
+            <a class="button button-primary" href="analyzer.html">Anza kuchambua <span aria-hidden="true">→</span></a>
+            <a class="button button-quiet" href="ratios.html">Jifunze uwiano</a>
+          </div>
+          <div class="hero-note"><span class="note-icon" aria-hidden="true">✓</span> Bure, rahisi kutumia, na data hubaki kwenye kifaa chako.</div>
+        </div>
+        <div class="hero-visual" aria-label="Mfano wa muhtasari wa uchambuzi wa kampuni">
+          <div class="visual-orbit orbit-one"></div><div class="visual-orbit orbit-two"></div>
+          <div class="analysis-card">
+            <div class="analysis-card-top"><div><span class="tiny-label">MUHTASARI WA UCHAMBUZI</span><strong>Kampuni ya mfano</strong></div><span class="status-pill">Mfano</span></div>
+            <div class="score-row"><div class="score-ring"><strong>78</strong><span>/100</span></div><div><span class="tiny-label">ALAMA YA THAMANI</span><strong class="score-verdict">Inavutia</strong><span class="score-caption">Muda mrefu</span></div></div>
+            <div class="mini-metrics">
+              <div><span>ROE</span><strong>18.4%</strong><em class="positive">+ Nzuri</em></div>
+              <div><span>Deni / Mtaji</span><strong>0.62</strong><em class="positive">+ Nzuri</em></div>
+              <div><span>Ukuaji wa faida</span><strong>12.1%</strong><em class="positive">+ Nzuri</em></div>
+            </div>
+            <div class="chart-label"><span>Utendaji wa kampuni</span><span>Mfano tu</span></div>
+            <div class="chart-bars" aria-hidden="true"><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i></div>
+          </div>
+          <div class="floating-badge badge-top"><span aria-hidden="true">↗</span> Uchambuzi rahisi</div>
+          <div class="floating-badge badge-bottom"><span aria-hidden="true">◎</span> DSE · Tanzania</div>
+        </div>
+      </div>
+    </section>
+    <section class="trust-strip" aria-label="Faida za Mchambuzi wa Hisa">
+      <div class="container trust-items"><span><b>12</b> uwiano wa kifedha</span><span><b>100</b> alama za uchambuzi</span><span><b>0</b> taarifa zako zinazotumwa</span><span><b>DSE</b> soko la ndani</span></div>
+    </section>
+    <section class="section section-intro">
+      <div class="container">
+        <div class="section-heading centered"><p class="eyebrow">JINSI INAVYOFANYA KAZI</p><h2>Ripoti ya fedha, sasa inaeleweka.</h2><p>Huhitaji kuwa mtaalamu wa fedha. Ingiza takwimu muhimu na upate muhtasari wa kusaidia uamuzi wako.</p></div>
+        <ol class="steps-grid">
+          <li class="step-card"><span class="step-number">01</span><div class="step-icon" aria-hidden="true">▤</div><h3>Chukua takwimu</h3><p>Tafuta taarifa za mwaka au robo mwaka kutoka kwenye ripoti ya kampuni uliyochagua.</p></li>
+          <li class="step-card"><span class="step-number">02</span><div class="step-icon" aria-hidden="true">⌨</div><h3>Ingiza taarifa</h3><p>Jaza bei ya hisa, mapato, faida na vipengele vingine vya msingi vya kifedha.</p></li>
+          <li class="step-card"><span class="step-number">03</span><div class="step-icon" aria-hidden="true">◷</div><h3>Elewa matokeo</h3><p>Pitia uwiano, alama na vigezo vinavyoeleza kwa nini kampuni imepata matokeo hayo.</p></li>
+          <li class="step-card"><span class="step-number">04</span><div class="step-icon" aria-hidden="true">↗</div><h3>Fanya utafiti zaidi</h3><p>Hifadhi au linganisha uchambuzi, kisha chunguza kampuni kwa kina kabla ya kuamua.</p></li>
+        </ol>
+      </div>
+    </section>
+    <section class="cta-band"><div class="container cta-content"><div><p class="eyebrow">HATUA YAKO INAYOFUATA</p><h2>Anza na kampuni moja leo.</h2><p>Jaribu data za mfano au tumia takwimu kutoka kwenye ripoti uliyonayo.</p></div><a class="button button-light" href="analyzer.html">Fungua kichambuzi <span aria-hidden="true">→</span></a></div></section>
+    <section class="section section-note"><div class="container note-panel"><span class="note-icon" aria-hidden="true">i</span><p><strong>Kumbuka:</strong> Alama na vizingiti ni mwongozo wa elimu, si utabiri wa bei wala hakikisho la faida. Hakikisha unafanya utafiti wako mwenyewe.</p><a href="about.html">Soma zaidi kuhusu zana hii →</a></div></section>
+  </main>
+  <footer class="site-footer"><div class="container footer-main"><div class="footer-brand"><a class="brand brand-footer" href="index.html"><img src="assets/logo.svg" alt="" width="36" height="36"><span>Mchambuzi <strong>wa Hisa</strong></span></a><p>Maarifa ya kifedha kwa wawekezaji wa muda mrefu.</p></div><div class="footer-links"><a href="analyzer.html">Chambua hisa</a><a href="ratios.html">Jifunze uwiano</a><a href="history.html">Uchambuzi wangu</a><a href="about.html">Kuhusu</a></div></div><div class="container footer-bottom"><span>© <span data-current-year>2026</span> Mchambuzi wa Hisa</span><span>Zana ya elimu kwa wawekezaji wa DSE.</span></div></footer>
+</body>
+</html>

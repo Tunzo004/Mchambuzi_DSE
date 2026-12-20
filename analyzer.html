@@ -1,0 +1,72 @@
+<!doctype html>
+<html lang="sw">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="description" content="Ingiza takwimu za kampuni ya DSE kupata uwiano wa kifedha na alama ya uwekezaji.">
+  <meta name="theme-color" content="#0c253f">
+  <title>Chambua hisa | Mchambuzi wa Hisa</title>
+  <link rel="icon" href="assets/logo.svg" type="image/svg+xml">
+  <link rel="stylesheet" href="css/style.css">
+  <script src="https://cdn.jsdelivr.net/npm/@supabase/supabase-js@2" defer></script>
+  <script src="js/supabase-client.js" defer></script>
+  <script src="js/main.js" defer></script>
+  <script src="js/auth.js" defer></script>
+  <script src="js/analyzer.js" defer></script>
+</head>
+<body>
+  <a class="skip-link" href="#main">Ruka hadi maudhui</a>
+  <header class="site-header"><div class="container header-inner">
+    <a class="brand" href="index.html" aria-label="Mchambuzi wa Hisa - mwanzo"><img src="assets/logo.svg" alt="" width="40" height="40"><span>Mchambuzi <strong>wa Hisa</strong></span></a>
+    <button class="menu-toggle" type="button" aria-expanded="false" aria-controls="primary-nav" aria-label="Fungua menyu"><span></span><span></span><span></span></button>
+    <nav class="site-nav" id="primary-nav" aria-label="Menyu kuu"><a href="index.html">Mwanzo</a><a href="analyzer.html" aria-current="page">Chambua hisa</a><a href="ratios.html">Jifunze uwiano</a><a href="history.html">Uchambuzi wangu</a><a href="about.html">Kuhusu</a><div class="auth-controls" id="auth-controls" aria-live="polite"></div><button class="theme-toggle" type="button" aria-label="Washa hali ya giza" title="Badili mwonekano"><span aria-hidden="true">☾</span></button></nav>
+  </div></header>
+  <main id="main">
+    <section class="page-hero"><div class="container"><p class="eyebrow">KICHAMBUZI CHA HISA</p><h1>Tathmini kampuni kwa takwimu.</h1><p>Ingiza taarifa kutoka kwenye ripoti ya fedha ili kuona uwiano na alama ya kampuni.</p></div></section>
+    <section class="section analyzer-section"><div class="container analyzer-layout">
+      <div class="form-panel">
+        <div class="panel-heading"><div><p class="eyebrow">TAARIFA ZA KAMPUNI</p><h2>Ingiza takwimu</h2></div><span class="required-note">* Inahitajika</span></div>
+        <div class="notice notice-info" role="note"><span aria-hidden="true">i</span><p>Tumia takwimu za fedha katika <strong>TZS</strong>. Unaweza kuzijaza kwa TZS, maelfu au milioni, mradi utumie kipimo kilekile kwa kila sehemu.</p></div>
+        <form id="analysis-form" novalidate>
+          <fieldset class="form-fieldset"><legend>Utambulisho wa kampuni</legend><div class="form-grid">
+            <div class="field"><label for="company">Jina la kampuni <span>*</span></label><input id="company" name="company" type="text" autocomplete="organization" required maxlength="80" placeholder="Mfano: Kampuni ya ABC"><small class="field-error" id="company-error"></small></div>
+            <div class="field"><label for="period">Kipindi cha ripoti <span>*</span></label><input id="period" name="period" type="text" required maxlength="30" placeholder="Mfano: Q3 2026"><small class="field-error" id="period-error"></small></div>
+          </div></fieldset>
+          <fieldset class="form-fieldset"><legend>Bei na hisa</legend><div class="form-grid">
+            <div class="field"><label for="sharePrice">Bei ya hisa (TZS) <span>*</span></label><input id="sharePrice" name="sharePrice" type="number" min="0.01" step="any" inputmode="decimal" required placeholder="0.00"><small class="field-error" id="sharePrice-error"></small></div>
+            <div class="field"><label for="shares">Idadi ya hisa zilizotolewa <span>*</span></label><input id="shares" name="shares" type="number" min="1" step="1" inputmode="numeric" required placeholder="Mfano: 1000000"><small class="field-error" id="shares-error"></small></div>
+          </div></fieldset>
+          <fieldset class="form-fieldset"><legend>Mapato na faida <span class="legend-hint">Kwa kipindi cha sasa na kilichopita</span></legend><div class="form-grid">
+            <div class="field"><label for="revenueCurrent">Mapato — sasa (TZS) <span>*</span></label><input id="revenueCurrent" name="revenueCurrent" type="number" min="0" step="any" inputmode="decimal" required placeholder="0"><small class="field-error" id="revenueCurrent-error"></small></div>
+            <div class="field"><label for="revenuePrevious">Mapato — kipindi kilichopita (TZS) <span>*</span></label><input id="revenuePrevious" name="revenuePrevious" type="number" min="0" step="any" inputmode="decimal" required placeholder="0"><small class="field-error" id="revenuePrevious-error"></small></div>
+            <div class="field"><label for="profitCurrent">Faida halisi — sasa (TZS) <span>*</span></label><input id="profitCurrent" name="profitCurrent" type="number" min="0" step="any" inputmode="decimal" required placeholder="0"><small class="field-error" id="profitCurrent-error"></small></div>
+            <div class="field"><label for="profitPrevious">Faida halisi — kipindi kilichopita (TZS) <span>*</span></label><input id="profitPrevious" name="profitPrevious" type="number" min="0" step="any" inputmode="decimal" required placeholder="0"><small class="field-error" id="profitPrevious-error"></small></div>
+          </div></fieldset>
+          <fieldset class="form-fieldset"><legend>Hali ya kifedha <span class="legend-hint">Kutoka kwenye mizania</span></legend><div class="form-grid">
+            <div class="field"><label for="assets">Jumla ya mali (TZS) <span>*</span></label><input id="assets" name="assets" type="number" min="0.01" step="any" inputmode="decimal" required placeholder="0"><small class="field-error" id="assets-error"></small></div>
+            <div class="field"><label for="liabilities">Jumla ya madeni (TZS) <span>*</span></label><input id="liabilities" name="liabilities" type="number" min="0" step="any" inputmode="decimal" required placeholder="0"><small class="field-error" id="liabilities-error"></small></div>
+            <div class="field"><label for="equity">Mtaji wa wanahisa (TZS) <span>*</span></label><input id="equity" name="equity" type="number" min="0.01" step="any" inputmode="decimal" required placeholder="0"><small class="field-error" id="equity-error"></small></div>
+            <div class="field"><label for="currentAssets">Mali za muda mfupi (TZS) <span>*</span></label><input id="currentAssets" name="currentAssets" type="number" min="0" step="any" inputmode="decimal" required placeholder="0"><small class="field-error" id="currentAssets-error"></small></div>
+            <div class="field"><label for="currentLiabilities">Madeni ya muda mfupi (TZS) <span>*</span></label><input id="currentLiabilities" name="currentLiabilities" type="number" min="0.01" step="any" inputmode="decimal" required placeholder="0"><small class="field-error" id="currentLiabilities-error"></small></div>
+            <div class="field"><label for="operatingCashFlow">Mtiririko wa fedha za uendeshaji (TZS) <span>*</span></label><input id="operatingCashFlow" name="operatingCashFlow" type="number" min="0" step="any" inputmode="decimal" required placeholder="0"><small class="field-error" id="operatingCashFlow-error"></small></div>
+          </div></fieldset>
+          <fieldset class="form-fieldset"><legend>Gawio</legend><div class="form-grid">
+            <div class="field"><label for="dividend">Gawio kwa kila hisa (TZS) <span>*</span></label><input id="dividend" name="dividend" type="number" min="0" step="any" inputmode="decimal" required placeholder="Mfano: 25"><small class="field-error" id="dividend-error"></small></div>
+          </div></fieldset>
+          <div class="form-error-summary" id="form-errors" role="status" aria-live="polite"></div>
+          <div class="form-actions"><button class="button button-primary" type="submit">Chambua kampuni <span aria-hidden="true">→</span></button><button class="button button-secondary" id="sample-button" type="button">Pakia data za mfano</button><button class="button button-text" id="reset-button" type="reset">Futa taarifa</button></div>
+        </form>
+      </div>
+      <aside class="analyzer-aside"><div class="aside-card"><span class="aside-icon" aria-hidden="true">✦</span><h3>Hujui pa kuanzia?</h3><p>Pakia data za mfano kuona jinsi matokeo yanavyoonekana. Takwimu hizo ni za kubuni kwa mafunzo tu.</p><a href="ratios.html">Fahamu uwiano kwanza <span aria-hidden="true">→</span></a></div><div class="disclaimer"><span aria-hidden="true">!</span><p>Hii ni zana ya kusaidia uamuzi, si ushauri wa kifedha.</p></div></aside>
+    </div></section>
+    <section class="section results-section" id="results" aria-labelledby="results-title" hidden><div class="container">
+      <div class="results-header"><div><p class="eyebrow">MATOKEO YA UCHAMBUZI</p><h2 id="results-title">Muhtasari wa kampuni</h2><p id="results-subtitle" class="muted"></p></div><button class="button button-secondary auth-only" id="save-button" type="button" hidden>Hifadhi uchambuzi</button><a class="button button-secondary guest-only" href="login.html">Ingia ili kuhifadhi uchambuzi</a></div>
+      <p class="auth-result-message" id="save-status" role="status" aria-live="polite"></p>
+      <div class="results-grid"><article class="result-score-card"><div class="score-card-top"><div><span class="tiny-label">ALAMA YA THAMANI</span><h3 id="score-verdict">—</h3></div><div class="result-score"><strong id="score-number">0</strong><span>/100</span></div></div><p id="score-description"></p><div class="progress-track" role="progressbar" aria-label="Alama ya thamani" aria-valuemin="0" aria-valuemax="100" aria-valuenow="0" id="score-progress"><span id="score-progress-bar"></span></div><p class="score-scale"><span>0</span><span>40</span><span>70</span><span>100</span></p><p class="disclaimer inline-disclaimer">Hii ni zana ya kusaidia uamuzi, si ushauri wa kifedha.</p></article><article class="result-info-card"><span class="tiny-label">TAARIFA MUHIMU</span><div class="key-metric"><span>EPS · Faida kwa hisa</span><strong id="key-eps">—</strong></div><div class="key-metric"><span>P/E · Bei / faida</span><strong id="key-pe">—</strong></div><div class="key-metric"><span>ROE · Faida / mtaji</span><strong id="key-roe">—</strong></div><div class="key-metric"><span>Dividend Yield</span><strong id="key-yield">—</strong></div></article></div>
+      <div class="table-wrap ratio-table-wrap"><table class="data-table"><caption>Uwiano wa kifedha na vigezo vya alama</caption><thead><tr><th scope="col">Uwiano</th><th scope="col">Matokeo</th><th scope="col">Kigezo</th><th scope="col">Hali</th><th scope="col">Alama</th></tr></thead><tbody id="results-body"></tbody></table></div>
+      <p class="results-footnote">EPS hutumia faida halisi ÷ idadi ya hisa. “Free-cash-flow proxy” hapa ni mtiririko wa fedha za uendeshaji (OCF) pekee; si hesabu kamili ya free cash flow.</p>
+    </div></section>
+  </main>
+  <footer class="site-footer"><div class="container footer-main"><div class="footer-brand"><a class="brand brand-footer" href="index.html"><img src="assets/logo.svg" alt="" width="36" height="36"><span>Mchambuzi <strong>wa Hisa</strong></span></a><p>Maarifa ya kifedha kwa wawekezaji wa muda mrefu.</p></div><div class="footer-links"><a href="analyzer.html">Chambua hisa</a><a href="ratios.html">Jifunze uwiano</a><a href="history.html">Uchambuzi wangu</a><a href="about.html">Kuhusu</a></div></div><div class="container footer-bottom"><span>© <span data-current-year>2026</span> Mchambuzi wa Hisa</span><span>Zana ya elimu kwa wawekezaji wa DSE.</span></div></footer>
+</body>
+</html>
